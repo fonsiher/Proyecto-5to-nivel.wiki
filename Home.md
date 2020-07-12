@@ -1,5 +1,5 @@
 # Bienvenido a la Wiki del Proyecto de generación de reportes de nacimientos en el Ecuador 
-## **Tema General: **Proyecto Integrador Gestión de Base de Datos, Sistemas de Información, Software Libre
+## **Tema General: ** Proyecto Integrador Gestión de Base de Datos, Sistemas de Información, Software Libre
 
 ## **Integrantes:**
 * Richard Camacho
