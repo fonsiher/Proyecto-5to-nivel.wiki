@@ -5,7 +5,8 @@
 ## FUNCIONES ADMINISTRADOR
 * El administrador posee los beneficios de agregar y eliminar usuarios según su criterio
 
-![Login](https://www.google.com/search?q=imagenes+de+login&rlz=1C1CHBF_esEC858EC858&sxsrf=ALeKk03EpgfU6gPy9_pNrXCJKsCE7U0ppA:1594798457659&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi37Lmc387qAhWCmOAKHSifAfEQ_AUoAXoECAwQAw&biw=1536&bih=722#imgrc=-gD3rpBpc1rvnM)
+![Login](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/software_login.JPG)
+
 
 ***
 ## FUNCIONES USUARIOS
