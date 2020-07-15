@@ -14,4 +14,4 @@
 * Descargar un reporte en PDF
 
 ![PDF](https://www.google.com/search?q=imagenes+de+pdf&tbm=isch&ved=2ahUKEwiZw5ie387qAhVQz1MKHTXzD8wQ2-cCegQIABAA&oq=imagenes+de+pdf&gs_lcp=CgNpbWcQAzICCAAyAggAMgIIADICCAAyBggAEAUQHjIGCAAQBRAeMgYIABAFEB4yBggAEAUQHjIGCAAQBRAeMgYIABAFEB46BAgjECc6BAgAEEM6BQgAELEDOggIABCxAxCDAVD3-wVY3osGYJ6OBmgAcAB4AIABqQOIAbEMkgEJMC42LjAuMS4xmAEAoAEBqgELZ3dzLXdpei1pbWc&sclient=img&ei=fbEOX9mQEtCezwK15r_gDA&bih=722&biw=1536&rlz=1C1CHBF_esEC858EC858#imgrc=Afp1xNuz81Fd3M)
-**
+***
