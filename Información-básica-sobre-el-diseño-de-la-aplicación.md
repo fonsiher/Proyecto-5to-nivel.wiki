@@ -15,5 +15,5 @@ Introducción:
 * Es en gran parte su seña de identidad y se combina con un estilo de botones y colores bien definido. 
 * Se apoya en la simplicidad, controlada pero no aburrida. Justo lo necesario para encantar al usuario.
 
-![PDF](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/report.JPG)
+![](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/tipografia.JPG)
 ***
