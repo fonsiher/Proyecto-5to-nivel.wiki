@@ -23,3 +23,8 @@ Introducción:
 * Rojo: Para errores y alertas importantes.
 
 ![Mensaje](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/Mensaje-Rojo.JPG)
+***
+## LENGUAJE
+* Desarrollado sin tecnicismos, es decir, únicamente con palabras comprensibles para cualquier usuario.
+* Amigable con el usuario ya que los mensajes de error y/o advertencias son muy claros para que se pueda entender el inconveniente.
+* Basado exclusivamente en el lenguaje de **_ESPAÑOL_**
