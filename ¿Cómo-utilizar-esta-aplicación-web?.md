@@ -4,10 +4,12 @@
 
 ![Login](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/software_login.JPG)
 
-![Ingreso Datos](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/IngresoDatos.JPG)
+![Ingreso Datos](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/registro-usuario.JPG)
 ***
 ## FUNCIONES ADMINISTRADOR
 * El administrador posee los beneficios de agregar y eliminar usuarios según su criterio
+
+![Agregar usuarios](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/add-usuario.JPG)
 ***
 ## FUNCIONES USUARIOS
 * Pueden realizar consultas según diversos tipos de filtros: Geográficos, Características y Cronológicos.
