@@ -1,16 +1,19 @@
 ***
+## DISEÑO GENERAL
+Introducción:
+* El diseño de la página está basado en una pulcritud brillante en la composición de la interfaz. Cada gráfico, botón y texto está acompañado por la idea de limpieza visual pero, a la vez, deslumbra con pequeños detalles.
+***
 ## LOGOTIPO
-* Se accede al sistema. **OJO** En el caso de no estar registrado, se ingresarán los datos para poder ingresar.
+* Presenta un diseño simple, fácil de identificar y de acuerdo a los estándares y temática del proyecto. 
+* Imagen que acompañará al usuario en toda la navegación mientras esté dentro de la página.
 
-![Login](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/software_login.JPG)
+![Logo](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/logo-proyecto.JPG)
+
 ***
-## FUNCIONES ADMINISTRADOR
-* El administrador posee los beneficios de agregar y eliminar usuarios según su criterio
-***
-## FUNCIONES USUARIOS
-* Pueden realizar consultas según diversos tipos de filtros: Geográficos, Características y Cronológicos.
-* Visualizar un gráfico estadístico sobre la consulta realizada.
-* Descargar un reporte en PDF
+## TIPOGRAFÍA
+* Existe una amplia diversidad en el tipo de letras. Las más usadas son 3: Arial,Verdana y Helvetica
+* Es en gran parte su seña de identidad y se combina con un estilo de botones y colores bien definido. 
+* Se apoya en la simplicidad, controlada pero no aburrida. Justo lo necesario para encantar al usuario.
 
 ![PDF](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/report.JPG)
 ***
