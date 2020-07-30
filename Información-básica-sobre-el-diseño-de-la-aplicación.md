@@ -27,4 +27,5 @@ Introducción:
 ## LENGUAJE
 * Desarrollado sin tecnicismos, es decir, únicamente con palabras comprensibles para cualquier usuario.
 * Amigable con el usuario ya que los mensajes de error y/o advertencias son muy claros para que se pueda entender el inconveniente.
+* Posee terminales con buena calidad de pantalla, en otras palabras, los caracteres son más legibles.
 * Basado exclusivamente en el lenguaje de **_ESPAÑOL_**
