@@ -20,3 +20,6 @@ Introducción:
 ## COLOR
 * Compuesto de unos significativos _colores reservados_ que no indican mucho. 
 * Como parte de un sistema cromático, el uso consistente, consciente y vinculado al contexto donde se aplica, es lo que lo llena de significado para el usuario.
+* Rojo: Para errores y alertas importantes.
+
+![Mensaje](https://github.com/fonsiher/Proyecto-5to-nivel/blob/master/Mensaje-Rojo.JPG)
