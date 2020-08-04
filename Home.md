@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki del Proyecto de generación de reportes de nacimientos en el Ecuador 
+# Bienvenido a la Wiki del Proyecto de generación de reportes de Nacimientos en el Ecuador 
 ## Tema General:Proyecto Integrador Gestión de Base de Datos, Sistemas de Información y Software Libre
 
 ## **Integrantes:**
